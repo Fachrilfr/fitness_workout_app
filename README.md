@@ -99,5 +99,3 @@ lib/
 
 ---
 
-## 📝 Lisensi
-Proyek ini dibuat untuk tujuan pembelajaran dan pengembangan antarmuka pengguna (UI). Anda bebas menggunakan atau memodifikasinya untuk kebutuhan portofolio Anda.
